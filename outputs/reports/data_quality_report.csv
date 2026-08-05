@@ -1,0 +1,19 @@
+,Data Type,Missing,Duplicate,Unique
+Row ID,int64,0,0,10194
+Order ID,str,0,0,8549
+Order Date,datetime64[us],0,0,717
+Ship Date,str,0,0,1338
+Ship Mode,str,0,0,4
+Customer ID,int64,0,0,5044
+Country/Region,str,0,0,2
+City,str,0,0,542
+State/Province,str,0,0,59
+Postal Code,str,0,0,654
+Division,str,0,0,3
+Region,str,0,0,4
+Product ID,str,0,0,15
+Product Name,str,0,0,15
+Sales,float64,0,0,88
+Units,int64,0,0,14
+Gross Profit,float64,0,0,121
+Cost,float64,0,0,95
